@@ -1,0 +1,10 @@
+<section class="shop-panel">
+  <h2 class="shop-title">Shop</h2>
+  @for (item of game.shopItems; track item.name) {
+    <app-shop-item
+      [item]="item"
+      [canAfford]="canAfford(item)"
+      (bought)="buyItem(item)">
+    </app-shop-item>
+  }
+</section>

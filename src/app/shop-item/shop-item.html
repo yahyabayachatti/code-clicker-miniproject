@@ -1,0 +1,11 @@
+<div class="shop-row">
+  <div class="shop-info">
+    <span class="item-name">{{ item.name }}: {{ item.count }}</span>
+    @if (item.name !== 'Lines/Click' && item.name !== 'Lines/Second') {
+      <span class="item-lps">(+{{ item.count * item.lps }} LPS)</span>
+    }
+  </div>
+  <button class="buy-btn" [class.disabled]="!canAfford" (click)="buy()" [disabled]="!canAfford">
+    {{ item.label }} (Cost: {{ item.cost }})
+  </button>
+</div>

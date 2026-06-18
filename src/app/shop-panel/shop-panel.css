@@ -1,0 +1,15 @@
+.shop-panel {
+  padding: 36px 44px;
+  overflow-y: auto;
+}
+.shop-title {
+  font-family: 'Orbitron', monospace;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #00e5ff;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(0, 229, 255, 0.18);
+}

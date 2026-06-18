@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@700;900&display=swap');
+
+.clicker-panel {
+  padding: 40px 24px;
+  border-right: 1px solid rgba(0, 229, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  background: rgba(0, 0, 0, 0.2);
+}
+.clicker-btn {
+  width: 145px;
+  height: 145px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #0f1a2e, #1a2d4a);
+  border: 2px solid rgba(0, 229, 255, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.12s ease;
+  user-select: none;
+  box-shadow: 0 0 28px rgba(0, 229, 255, 0.08);
+}
+.clicker-btn:hover {
+  border-color: rgba(0, 229, 255, 0.55);
+  box-shadow: 0 0 44px rgba(0, 229, 255, 0.2);
+  transform: translateY(-2px);
+}
+.clicker-btn.clicked {
+  transform: scale(0.91);
+  box-shadow: 0 0 55px rgba(0, 229, 255, 0.5);
+  border-color: #00e5ff;
+}
+.clicker-icon {
+  font-family: 'Orbitron', monospace;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #00e5ff;
+  text-shadow: 0 0 16px rgba(0, 229, 255, 0.7);
+}
+.clicker-hint {
+  font-size: 0.6rem;
+  color: rgba(0, 229, 255, 0.35);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.stats {
+  width: 100%;
+  background: rgba(0, 229, 255, 0.03);
+  border: 1px solid rgba(0, 229, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.stat-row:last-child {
+  border-bottom: none;
+}
+.stat-label {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.stat-value {
+  font-size: 0.9rem;
+  color: #00e5ff;
+  font-weight: 700;
+}
+.reset-btn {
+  background: rgba(239, 68, 68, 0.12);
+  color: #fc8181;
+  border: 1px solid rgba(239, 68, 68, 0.28);
+  padding: 9px 24px;
+  border-radius: 7px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: all 0.2s ease;
+}
+.reset-btn:hover {
+  background: rgba(239, 68, 68, 0.25);
+  color: #feb2b2;
+}
